@@ -18,7 +18,7 @@
 ![223050088-ce9e3ce4-b1c4-4ae6-967a-f8320445745c](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/3fd8115d-62b4-4d8c-ac11-ac195d57956e)  
 
  #### 3.아래 URL 붙여넣기 후 확인  
-#####https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json  
+##### https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json  
 
 
 ![223050093-a236922c-8385-4bba-80ec-df46f53ad6a8](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/6424544a-e27f-4222-9428-409b11743843)  
