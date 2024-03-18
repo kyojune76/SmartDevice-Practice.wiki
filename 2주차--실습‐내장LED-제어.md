@@ -11,7 +11,7 @@
 
 ![230758166-80705eb5-6eaf-486f-b90f-62167e5d8452](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/03df489a-05b6-452a-ae23-1eff7546ad3b)  
 
-2.아두이노 IDE에서 ESP32설정    
+### 2.아두이노 IDE에서 ESP32설정    
   #### 1.아두이노 IDE열기  
   #### 2.왼쪽 상단 파일 > 환경설정 > 추가적인 보드 매니저 URLs > 우측 버튼 클릭  
   
@@ -30,7 +30,7 @@
   
 ![223050082-b726529e-364b-4b54-b97f-c740cee37292](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/7fbebbf7-29f8-4261-8137-69aae2cf75a3)  
  
-3.ESP32  
+### 3.ESP32  
 #### 1. 툴 > 보드 > ESP32 > 해당 esp32 종류 확인 후 설정  
   
 ![223051835-105d1043-d271-4aa3-89d4-670d91351a2e](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/3c59c66c-e226-4b3f-9fe7-959ca4b0f4cf)  
@@ -39,7 +39,7 @@
 ![223051944-66b8d24c-0246-4728-b688-ca75904658a3](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/ac14b832-21f5-4066-ba16-f3874298b455)  
 #### 3. 툴 > Port > Port 연결 확인  
 
-4.내부 LED 점멸  
+### 4.내부 LED 점멸  
   #### 1. 1. IDE에 코드 입력  
 ![224239018-c12cffb7-55bb-4cb3-b957-c6ba2c9f042d](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/bead090d-cf6c-47bc-b0a4-688737e64911)  
 #### 2. Upload ( 왼쪽 상단에 ‘ -> ‘ 표시 클릭)  
@@ -54,7 +54,14 @@
 #### 3. 점멸확인  
 ![224239162-e68f6337-40ad-4bcd-9ebc-0185696d4b66](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/d6ac9b03-3e25-4eca-a7fe-afb61d18fe7b)  
 
+### 4.LED점멸 영상  
+
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/9651e56b-ca78-4d48-87db-bbfb51bb6ce4
 
 
 
+### 후기  
+ 아두이노를 접해본적은 있었으나 아두이노 전용보드를 사용했었던것과 달리 
+esp32라는 다양한기능을 가진 보드로는 처음 해봤기때문에 새로운 경험이었고 
+무엇보다 깃허브를 조금이나마 더 이해할수있는 좋은 경험이었습니다.
   
