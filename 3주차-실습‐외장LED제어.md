@@ -152,7 +152,7 @@ https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1088ba17-dc5d
 https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e1264ca7-16d0-4d4d-9506-77212e09957a
 
 <br/> 
-후기
-=====
+후기  <br/>
+=====  <br/>
 디지털 입출력과 아날로그 입출력에 대한 차이를 직접 esp32로 실습하면서 알수있었으며<br/>
 훗날 다시 사용해보고싶고 스마트 디바이스 이해에 직접적인 도움이 되는 실습이었다. 
