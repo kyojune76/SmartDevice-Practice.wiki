@@ -102,9 +102,9 @@ https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/3be4eb47-65ae
 https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/b373b913-68be-4111-8c8e-58771665e25b
 
 
-<br />
-### 3.디지털 입력을 사용한 LED점멸
-#### 코드작성 <br />
+
+###  3.디지털 입력을 사용한 LED점멸
+####  코드작성 <br />
 
 
 `const int buttonPin=33;`  
