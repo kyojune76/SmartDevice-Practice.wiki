@@ -133,18 +133,17 @@ https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1088ba17-dc5d
 
 ### 4.아날로그 입력을 사용한 LED점멸
 #### 코드작성 <br />
-`const int potPin=34;<br/>
-const int LedPin=4;<br/>
-int potValue= 0;<br/>
-void setup() {<br/>
-  pinMode(potPin, INPUT);<br/>
-  pinMode(LedPin, OUTPUT);<br/>
-}<br/>
-<br/>
-void loop() {<br/>
-potValue=analogRead(potPin);<br/>
-analogWrite(LedPin,map(potValue,0,4095,0,255));<br/>
- delay(500);<br/>
-<br/>
-}<br/>`
+`const int potPin=34;`<br/>
+`const int LedPin=4;`<br/>
+`int potValue= 0;`<br/>
+`void setup() {`<br/>
+ ` pinMode(potPin, INPUT);`<br/>
+  `pinMode(LedPin, OUTPUT);`<br/>
+`}`<br/>
+
+`void loop() {`<br/>
+`potValue=analogRead(potPin);`<br/>
+`analogWrite(LedPin,map(potValue,0,4095,0,255));`<br/>
+ `delay(500);`<br/>
+`}`<br/>
 
