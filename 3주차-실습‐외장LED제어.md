@@ -1,3 +1,7 @@
+목차
+=====
+ESP핀맵 설명
+ESP32의 ADC및 DAC
 인풋 아웃풋  esp32  
 cpu Gpio란것은 general purpose  input output esp32의 일부 핀들은 gpio 핀이다.  
 uart  
