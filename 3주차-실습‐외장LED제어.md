@@ -99,7 +99,9 @@ https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/3be4eb47-65ae
 `analogWrite(ledPin,i);`<br />
 `delay(15);`<br />
 
-https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/05817833-98b2-4291-b145-e943919737db
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/b373b913-68be-4111-8c8e-58771665e25b
+
+
 <br />
 ### 3.디지털 입력을 사용한 LED점멸
 #### 코드작성 <br />
@@ -146,4 +148,7 @@ https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1088ba17-dc5d
 `analogWrite(LedPin,map(potValue,0,4095,0,255));`<br/>
  `delay(500);`<br/>
 `}`<br/>
+
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e1264ca7-16d0-4d4d-9506-77212e09957a
+
 
