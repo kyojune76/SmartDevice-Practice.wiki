@@ -63,11 +63,16 @@
 
 
 
-##ESP핀맵 설명
+## ESP핀맵 설명
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/bcf5c78d-959c-44d8-b47c-bb605bbfeff7)
 <br />
-#### GND -극 <br />
-#### VCC +극 <br />
+#### 1.GND -극 <br />
+#### 2.VCC +극 <br />
+<br/>
+
+## 외부 LED점멸 실습<br />
+#### 코드작성 <br />
+
 const int buttonPin=33;  
 
 const int LedPin=4;  
