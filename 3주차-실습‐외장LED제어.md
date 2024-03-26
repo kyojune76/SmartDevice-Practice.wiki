@@ -71,50 +71,80 @@
 <br/>
 
 ## 외부 LED점멸 실습<br />
+### 1.디지털 출력을 사용한 LED점멸
+#### 코드작성 <br />
+`const int ledPin=4;`<br />
+`void setup(){`<br />
+`pinMode(ledPin,OUTPUT);`<br />
+`}`<br />
+`void loop(){`<br />
+`digitalWrite(ledPin,HIGH);`<br />
+`delay(1000);`<br />
+`digitalWrite(ledPin,LOW);`<br />
+`delay(1000);`<br />
+
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/3be4eb47-65ae-4d0b-8c5a-5ac0b766ecbd
+
+### 2.아날로그 출력을 사용한 LED점멸
+#### 코드작성 <br />
+`const int ledPin=4;`<br />
+`void setup(){`<br />
+`pinMode(ledPin,OUTPUT);`<br />
+`}`<br />
+`void loop(){`<br />
+`for(int i=0;i<=255;i++){`
+`analogWrite(ledPin,i);`<br />
+`delay(15);`<br />
+`for(int i=255;i>=0;i--){`
+`analogWrite(ledPin,i);`<br />
+`delay(15);`<br />
+
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/05817833-98b2-4291-b145-e943919737db
+<br />
+### 3.디지털 입력을 사용한 LED점멸
 #### 코드작성 <br />
 
-const int buttonPin=33;  
 
-const int LedPin=4;  
+`const int buttonPin=33;`  
 
-int buttonState= 0;  
-// the setup function runs once when you press reset or power the board
-void setup() {
-  // initialize digital pin LED_BUILTIN as an output.
-  pinMode(LedPin, OUTPUT);
-  pinMode(buttonPin, INPUT);
-}
+`const int LedPin=4;  `
 
-// the loop function runs over and over again forever
-void loop() {
- buttonState=digitalRead(buttonPin);
+`int buttonState= 0;`  
+`void setup() {`
+ `pinMode(LedPin, OUTPUT);`
+  `pinMode(buttonPin, INPUT);`
+`}`
 
- if(buttonState == LOW){
-digitalWrite(LedPin,HIGH);
- }
+`void loop() {`
+` buttonState=digitalRead(buttonPin);`
 
-  else{
-digitalWrite(LedPin,LOW);
- }
-                     // wait for a second
-}  
+` if(buttonState == LOW){`
+`digitalWrite(LedPin,HIGH);`
+ `}`
 
-const int potPin=34;
-const int LedPin=4;
-int potValue= 0;
-// the setup function runs once when you press reset or power the board
-void setup() {
-  // initialize digital pin LED_BUILTIN as an output.
-  pinMode(potPin, INPUT);
-  pinMode(LedPin, OUTPUT);
-}
+  `else{`
+`digitalWrite(LedPin,LOW);`
+ `}`
+`}` 
+ 
 
-// the loop function runs over and over again forever
-void loop() {
-potValue=analogRead(potPin);
-analogWrite(LedPin,map(potValue,0,4095,0,255));
- delay(500);
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1088ba17-dc5d-42c2-a737-e4049598e87e
 
-                     // wait for a second
-}
+
+### 4.아날로그 입력을 사용한 LED점멸
+#### 코드작성 <br />
+`const int potPin=34;<br/>
+const int LedPin=4;<br/>
+int potValue= 0;<br/>
+void setup() {<br/>
+  pinMode(potPin, INPUT);<br/>
+  pinMode(LedPin, OUTPUT);<br/>
+}<br/>
+<br/>
+void loop() {<br/>
+potValue=analogRead(potPin);<br/>
+analogWrite(LedPin,map(potValue,0,4095,0,255));<br/>
+ delay(500);<br/>
+<br/>
+}<br/>`
 
