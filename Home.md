@@ -4,3 +4,4 @@
 [2주차 실습-내장LED 제어](https://github.com/kyojune76/SmartDevice-Practice/wiki/2%EC%A3%BC%EC%B0%A8--%EC%8B%A4%EC%8A%B5%E2%80%90%EB%82%B4%EC%9E%A5LED-%EC%A0%9C%EC%96%B4)  
 [3주차 실습-외부 LED점멸](https://github.com/kyojune76/SmartDevice-Practice/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EC%99%B8%EC%9E%A5LED%EC%A0%9C%EC%96%B4)  
 [4주차 실습-블루투스통신](https://github.com/kyojune76/SmartDevice-Practice/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4%ED%86%B5%EC%8B%A0)
+[5주차 실습-웹서버 연결]
