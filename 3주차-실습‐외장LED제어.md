@@ -48,9 +48,9 @@
   
   
 ### **PWM**  
-#### 직선부분 <->곡선부분(pwm)    
-#### PWM이란 Pulse width modulation==>출력 디지탈==>dac를 안쓰고도 조명의 밝기를 바꿔줄수있음  
-#### pwm과 dac의 차이점은 알아두자  
+> 직선부분 <->곡선부분(pwm)    
+- PWM이란 Pulse width modulation==>출력 디지탈==>dac를 안쓰고도 조명의 밝기를 바꿔줄수있음  
+- pwm과 dac의 차이점은 알아두자  
 
  
 
