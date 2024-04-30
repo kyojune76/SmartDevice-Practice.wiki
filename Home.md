@@ -6,3 +6,4 @@
 [4주차 실습-블루투스통신](https://github.com/kyojune76/SmartDevice-Practice/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4%ED%86%B5%EC%8B%A0)  
 [5주차 실습-웹서버 연결](https://github.com/kyojune76/SmartDevice-Practice/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EC%9B%B9%EC%84%9C%EB%B2%84-%EC%97%B0%EA%B2%B0)  
 [7주차 실습-포트포워딩/온습도 센서 제어](https://github.com/kyojune76/SmartDevice-Practice/wiki/7%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%94%A9-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4)
+[8주차 실습-ip와 웹서버 구축&포트포워드]
