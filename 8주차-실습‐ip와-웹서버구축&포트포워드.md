@@ -201,4 +201,6 @@ void loop() {
 화면 의 forwarding 안의 주소를 입력하게 되면 언제 어디서나 웹서버의 정보를 확인가능하다.
 ![tcp](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/4aa6dd3d-0e88-4b45-b2eb-155d07022f3b)
 
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/f4bc9b45-8e24-4c0b-a830-ef13c8ed0826)
+
 
