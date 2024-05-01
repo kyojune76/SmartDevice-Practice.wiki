@@ -4,8 +4,8 @@
 2. 유동ip
 3. DDNS
 4. 웹서버 운영방법 
-5. 포트포워딩 설정하는법
-
+5. 포트포워딩 설정하는법  
+6. 웹서버 활용한 DH11온습도 제어
 
  
 * # ipv4&ipv6
@@ -50,3 +50,133 @@ lg유플러스사의 공유기를 사용하기 때문에 192.168.219.1 사용하
 * 프로토콜: 포트 포워딩할 프로토콜입니다. TCP 또는 UDP 중 하나를 선택할 수 있습니다.
 * 저장: 포트 포워딩 설정을 완료하고 저장합니다.
 * 완료: 설정을 저장한 후 라우터를 다시 시작하거나 적용을 클릭하여 변경 사항을 적용합니다.
+
+# 6.웹서버를 사용한 DH11제어
+--------------------------------
+> 1. 라이브러리 설치
+> * 라이브러리 매니저에서 DHT검색  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/de39a722-cf55-4cac-86f8-0c58c5911a87)
+
+> 2.코드 입력
+> 
+```
+// Import required libraries
+#include <WiFi.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebSrv.h>
+
+// Replace with your network credentials
+const char* ssid = "Galaxy Tab S6 Lite8B05";
+const char* password = "juli4075";
+
+// 현재 출력 상태를 저장하는 보조 변수
+String output2State = "off";
+
+// GPIO 핀에 출력 변수 할당
+const int output2 = 2;
+
+// Create AsyncWebServer object on port 80
+AsyncWebServer server(80);
+
+const char index_html[] PROGMEM = R"rawliteral(
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <style>
+    html { font-family: Helvetica; display: inline-block; 
+            margin: 0px auto; text-align: center; }
+    .button { background-color: #4CAF50; border: none; 
+              color: white; padding: 16px 40px; text-decoration: none; 
+              font-size: 30px; margin: 2px; cursor: pointer; }
+    .button2 { background-color: #555555; }
+  </style>
+</head>
+<body>
+  <h1>ESP32 웹 서버</h1>
+  <p>GPIO 2 - 상태 %STATE%</p>
+  %BUTTON%
+</body>
+</html>
+)rawliteral";
+
+// Replaces placeholder with button section in your web page
+String processor(const String& var){
+  //Serial.println(var);
+  if(var == "STATE")
+  {
+    return output2State;
+  }
+  if(var == "BUTTON"){
+    String buttons = "";
+    
+    if (output2State == "off")
+    {
+      buttons += "<p><a href=\"/2/on\"> \
+                  <button class=\"button\">ON</button></a></p>";
+    }
+    else
+    {
+      buttons += "<p><a href=\"/2/off\"> \
+                  <button class=\"button button2\">OFF</button></a></p>";
+    }
+    return buttons;
+  }
+  return String();
+}
+
+void setup(){
+  // Serial port for debugging purposes
+  Serial.begin(115200);
+  delay(3000);
+
+  // 출력 변수를 출력으로 초기화
+  pinMode(output2, OUTPUT);
+  // 출력을 LOW로 설정
+  digitalWrite(output2, LOW);
+  
+  // SSID와 비밀번호로 Wi-Fi 네트워크에 연결
+  Serial.print("연결 중: ");
+  Serial.println(ssid);
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  // 로컬 IP 주소 출력 및 웹 서버 시작
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨.");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+  
+  // Route for root / web page
+  server.on("/", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send_P(200, "text/html", index_html, processor);
+  });
+
+  // Send a GET request to <ESP_IP>/2/on 
+  server.on("/2/on", HTTP_GET, [] (AsyncWebServerRequest *request) {
+    Serial.println("GPIO 2 ON");
+    output2State = "on";
+    digitalWrite(output2, HIGH);
+    request->send_P(200, "text/html", index_html, processor);
+  });
+
+  // Send a GET request to <ESP_IP>/2/off
+  server.on("/2/off", HTTP_GET, [] (AsyncWebServerRequest *request) {
+    Serial.println("GPIO 2 OFF");
+    output2State = "off";
+    digitalWrite(output2, LOW);
+    request->send_P(200, "text/html", index_html, processor);
+  });
+  
+  // Start server
+  server.begin();
+}
+
+void loop() {
+
+}
+```
