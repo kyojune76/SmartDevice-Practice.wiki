@@ -195,7 +195,10 @@ void loop() {
 2. your autotoken 복사  
  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1d3370dd-eda9-4d0f-b8f9-c772ceb8f436)  
-3. ngrock파일 열고 ngrock config add-autotoken 입력후 토큰 붙여넣기함  
+3. ngrock파일 열고 ngrock config add-autotoken 입력후 토큰 붙여넣기하여 인증키를 저장함  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/dcb3af77-0faf-4a44-a2f8-1aab11a3fd29)  
-4. 
+4. ngrok tcp 80을 명령프롬프트 창에 입력하면 이런 화면이 뜬다. <br/>
+화면 의 forwarding 안의 주소를 입력하게 되면 언제 어디서나 웹서버의 정보를 확인가능하다.
+![tcp](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/4aa6dd3d-0e88-4b45-b2eb-155d07022f3b)
+
 
