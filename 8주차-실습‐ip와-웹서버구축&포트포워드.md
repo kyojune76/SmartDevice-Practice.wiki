@@ -6,6 +6,7 @@
 4. 웹서버 운영방법 
 5. 포트포워딩 설정하는법  
 6. 웹서버 활용한 DH11온습도 제어
+7. 외부에서 웹서버 접속
 
  
 * # ipv4&ipv6
@@ -66,8 +67,8 @@ lg유플러스사의 공유기를 사용하기 때문에 192.168.219.1 사용하
 #include <ESPAsyncWebSrv.h>
 
 // Replace with your network credentials
-const char* ssid = "Galaxy Tab S6 Lite8B05";
-const char* password = "juli4075";
+const char* ssid = "Kyojune";
+const char* password = "123456a7";
 
 // 현재 출력 상태를 저장하는 보조 변수
 String output2State = "off";
@@ -180,3 +181,21 @@ void loop() {
 
 }
 ```
+> 3.실행결과 
+>  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/7aaa88cc-eef8-4cda-ab73-1d52ce807575)  <br/>
+이 ip주소를 브라우저에 치게되면 <br/>
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/8ca10c1a-7cea-451f-9458-6756b224ff1c)  <br/>
+웹서버를 통해 온습도를 실시간으로 측정할 수 있게 된다.
+<br/>
+# 7. 외부에서 웹서버 접속
+------------------------
+1. ngrok 가입 및 다운로드  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/f7a2fc6a-cd51-4b2c-add1-12f683da7294)  
+2. your autotoken 복사  
+ 
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/1d3370dd-eda9-4d0f-b8f9-c772ceb8f436)  
+3. ngrock파일 열고 ngrock config add-autotoken 입력후 토큰 붙여넣기함  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/dcb3af77-0faf-4a44-a2f8-1aab11a3fd29)  
+4. 
+
