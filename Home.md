@@ -8,3 +8,4 @@
 [7주차 실습-포트포워딩/온습도 센서 제어](https://github.com/kyojune76/SmartDevice-Practice/wiki/7%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%94%A9-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4)  
 [8주차 실습-ip와 웹서버 구축&포트포워드](https://github.com/kyojune76/SmartDevice-Practice/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90ip%EC%99%80-%EC%9B%B9%EC%84%9C%EB%B2%84%EA%B5%AC%EC%B6%95&%ED%8F%AC%ED%8A%B8%ED%8F%AC%EC%9B%8C%EB%93%9C)  
 [10주차 실습-초음파 센서& 부저](https://github.com/kyojune76/SmartDevice-Practice/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%84%BC%EC%84%9C&-%EB%B6%80%EC%A0%80)
+[11주차 실습-Firebase를 이용한 조도센서 제어](https://github.com/kyojune76/SmartDevice-Practice/wiki/11%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90FIrebase%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%A1%B0%EB%8F%84%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4)
