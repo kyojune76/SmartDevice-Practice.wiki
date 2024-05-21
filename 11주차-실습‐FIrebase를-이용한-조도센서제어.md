@@ -1,7 +1,7 @@
 목차
 ================
-1.FIREBASE
-2.FIREBASE를 사용하여 LED제어실습
+1.FIREBASE  
+2.FIREBASE를 사용하여 LED제어실습  
 3.조도센서
 
 
@@ -30,5 +30,5 @@
  
 2.FIREBASE를 사용하여 LED제어실습
 -----------------------------------------------
-* 아두이노를 켠후 FIREBASE ESP32 CLINET BY MOBIZT를 검색하고 설치한.
+* 아두이노를 켠후 FIREBASE ESP32 CLINET BY MOBIZT를 검색하고 설치한다.
 * 
