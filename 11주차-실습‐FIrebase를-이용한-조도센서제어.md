@@ -2,8 +2,9 @@
 ================
 1.FIREBASE  
 2.FIREBASE를 사용하여 LED제어실습  
-3.조도센서 데이터 로깅
+3.조도센서 데이터 로깅  
 4.FIREBASE 활용
+5. 후기  
 
 1. FIREBASE
 ----------------------------
@@ -304,12 +305,12 @@ else
 4.FIREBASE 활용  
 --------------------------
 
-* ESP32를 통해 실시간 빛겐서값의 변화를 보여주는 앱을 만들어 보자.  
-* 앱이름 정해서 입력한다.
+* ESP32를 통해 실시간 빛겐서값의 변화를 보여주는 앱을 만들어 보자.      
+* 앱이름 정해서 입력한다.  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/6b54fe11-17ab-4d0f-b7c9-7ccd45bf63d6)
-* 등록하고 SCRIPT는 저장해둔다.
+* 등록하고 SCRIPT는 저장해둔다.  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/8ec9bbc7-f111-48ed-ae3b-4e6face6e4b5)
-* 프로젝트 코드
+* 프로젝트 코드  
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -462,3 +463,8 @@ return dateTime;
 ```   
 * 실행결과 
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/7118d53b-960e-44b0-bee6-8466b92bbddd)
+
+
+후기
+===============
+이번 11주차 실습은 firebase를 통해서 정말 많은것을했는데 앱으로 만들어서 조도센서 변화량을 볼수있다는것이 정말 흥미로웠다.
