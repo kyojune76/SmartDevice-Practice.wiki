@@ -8,12 +8,20 @@
 
 1. FIREBASE
 ----------------------------
-> 프로젝트 이름 입력
+* firebase란? 
+```
+firebase는 Google의 모바일 앱 개발 플랫폼입니다. 여기에는 엔드투엔드 개발 환경, 앱 개발 시간 단축, 확장 가능한 인프라가 포함됩니다.  
+ Firebase는 웹 및 모바일 애플리케이션 구축을 위한 백엔드 플랫폼입니다.  
+ Google이 2014년에 인수하기 전에 인증 및 호스팅을 통해 실시간 데이터베이스가 되었습니다.   
+하기 전에 클라우드 메시징, 서버리스 컴퓨팅, 광고 및 분석으로 확장되어 Cloud Firestore를 출시하여 이러한 기술을 "서비스형 백엔드"(BaaS) 오퍼링에 통합했습니다.  
+ Firebase는 Apple, Android, JavaScript, C++ 등을 위한 SDK를 제공하여 프론트엔드 개발에 집중하면서 백엔드에서 인프라를 쉽게 확장할 수 있는 플랫폼입니다.
+```
+> 프로젝트 이름 입력  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/f3f18d97-8ebf-4f4e-a630-8867cb132606)
-![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e75dd84e-98ff-4481-b1f6-8931752d6ce4)
-> > 프로젝트 생성을 눌러주고 REALTIME DATABASE에 들어간다.
-![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/921baaff-5ec4-407b-9a1f-235a84a4b478)  
- 그리고 데이터베이스 만든다.  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e75dd84e-98ff-4481-b1f6-8931752d6ce4)  
+> > 프로젝트 생성을 눌러주고 REALTIME DATABASE에 들어간다.  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/921baaff-5ec4-407b-9a1f-235a84a4b478)    
+ 그리고 데이터베이스 만든다.    
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/f22b98a0-462c-4f4d-a937-2380ad323ee3)
 > > >실시간 데이터베이스의 위치는 미국으로 설정한 후 테스트모드로 사용 설정한다.  
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/ccafc836-09dd-4dae-bc3c-caf3af2cceee)
