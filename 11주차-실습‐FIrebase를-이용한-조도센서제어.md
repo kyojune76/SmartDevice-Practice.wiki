@@ -3,7 +3,7 @@
 1.FIREBASE  
 2.FIREBASE를 사용하여 LED제어실습  
 3.조도센서 데이터 로깅  
-4.FIREBASE 활용
+4.FIREBASE 활용  
 5. 후기  
 
 1. FIREBASE
