@@ -30,5 +30,8 @@
  
 2.FIREBASE를 사용하여 LED제어실습
 -----------------------------------------------
-* 아두이노를 켠후 FIREBASE ESP32 CLINET BY MOBIZT를 검색하고 설치한다.
-* 
+* 아두이노를 켠후 FIREBASE ESP32 CLINET BY MOBIZT를 검색하고 설치한다.(4.3.10.VERSION)  
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/df96799f-f5e3-4925-b075-26e8babe0ae0)
+
+*코드 입력
+ 
