@@ -96,5 +96,25 @@ void onLedStateChange()  { // 아두이노 클라우드의 대시보드에서 le
 * 코드를 입력하려고하나 업로드가 되지않는데 이때 밑에 Learn More라고 뜨는데 이를 눌러 Client Agent를 설치해야한다.
 * Start를 누른다->윈도우 64용으로 다운 
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/f2f65624-3b9f-4703-bf82-93c953b2e3bf)
+* DASHBOARD설정(위젯 만들기위함)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e13db351-1125-4a0e-8330-a71d8bd68b52)
+* 스위치 위젯클릭 led_state 변수를 제어할 switch 위젯을 선택. 위젯의 이름을 정해 준 뒤 “Link Variable” 버튼을 클
+릭 해준다. 디바이스(ESP32)와 변수(led_state)를 선택하여 위젯에 연결해 준다.
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/02dc7195-22c6-4314-b866-7b4500343ab0)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/0df88a69-0d89-40c1-88d7-15b9327efc5b)
+
+*차트도 TEMPERATURE과 연결해준다.
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/654084b5-a0d0-41af-9e03-de1b45f1e72a)
+*실행결과   
+
+
+https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/fac94449-e0e9-4dd8-9267-fc06dcd472ee
+
+2. NTP서버를 활용한 디지털시계만들기
+===============================
+
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/0d0a6bcb-6f33-463e-b480-d4c7ca3cbd4d)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/c2d2b6e1-59fd-482d-bf61-800d3d9c8491)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/d02c6a45-7c9f-4e6d-8e02-ecaa44067a86)
 
 
