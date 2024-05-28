@@ -19,3 +19,7 @@
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/56f51fe5-257a-41b9-9367-732504cab661)
 ADD VARIABLE에서 led_state와 boolean을 만듦
 ![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/31008dae-87a7-4cc4-b2b3-293f2c6b8783)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/e0147e12-8867-4f0e-b8ac-5e7c0fafaf3f)
+![image](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/5986a54e-1c45-4a86-bdcd-bfa855fb9170)
+
+
