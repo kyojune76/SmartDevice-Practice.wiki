@@ -328,3 +328,9 @@ String urlencode(String str) {
 
 * 실행결과
 ![0604_2](https://github.com/kyojune76/SmartDevice-Practice/assets/154435744/14e11505-31d3-4546-89fa-4c9e0a0ad99a)
+
+
+후기 
+================
+api를 사용해보아서 좋은 경험이었으며, 미세먼지 수치를 분석한 것 뿐만 아니라 내가 만들고 싶은 사용하고 싶은 데이터를 가져다 쓰는 방법을<br/>
+배울수있는 좋은 시간이었다.
