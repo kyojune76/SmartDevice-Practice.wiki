@@ -10,4 +10,5 @@
 [10주차 실습-초음파 센서& 부저](https://github.com/kyojune76/SmartDevice-Practice/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EC%B4%88%EC%9D%8C%ED%8C%8C%EC%84%BC%EC%84%9C&-%EB%B6%80%EC%A0%80)  
 [11주차 실습-Firebase](https://github.com/kyojune76/SmartDevice-Practice/wiki/11%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90Firebase)  
 [12주차 실습-아두이노 클라우드&NTP서버 활용](https://github.com/kyojune76/SmartDevice-Practice/wiki/12%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C&NTP%EC%84%9C%EB%B2%84-%ED%99%9C%EC%9A%A9)  
-[13주차 실습-api와 oled실습](https://github.com/kyojune76/SmartDevice-Practice/wiki/13%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90api%EC%99%80-oled%EC%8B%A4%EC%8A%B5)
+[13주차 실습-api와 oled실습](https://github.com/kyojune76/SmartDevice-Practice/wiki/13%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%E2%80%90api%EC%99%80-oled%EC%8B%A4%EC%8A%B5)  
+[14주차 실습-토양센서값 카카오톡 전달하기] 
